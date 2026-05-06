@@ -4,9 +4,9 @@ Here’s a clean, professional **GitHub project description** you can directly p
 
 ---
 
-## 👁️ Neo Vision / OcuSense – Eye Health Monitoring System
+## 👁️ Neo Vision – Eye Health Monitoring System
 
-Neo Vision (OcuSense) is a real-time eye health and environment monitoring system that combines **hardware sensors** and **computer vision** to help users maintain healthy screen habits and reduce eye strain.
+Neo Vision  is a real-time eye health and environment monitoring system that combines **hardware sensors** and **computer vision** to help users maintain healthy screen habits and reduce eye strain.
 
 The system uses a **dual-layer architecture**:
 
